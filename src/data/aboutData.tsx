@@ -10,7 +10,6 @@ import henry from '../assets/exec/henry.jpg';
 import leo from '../assets/exec/leo.jpg';
 import robert from '../assets/exec/robert.jpg';
 import keshav from '../assets/exec/keshav.jpg';
-import aarsh from '../assets/exec/aarsh.jpg';
 import gokul from '../assets/exec/gokul.jpg';
 import ewan from '../assets/exec/ewan.jpg';
 
@@ -43,7 +42,6 @@ export const chairs = [
   { name: 'Gokul Balaji', link: '', image: gokul },
   { name: 'Manav Chandaka', link: 'https://www.linkedin.com/in/manavchandaka/', image: manav },
   { name: 'Ewan McPhilliamy', link: '', image: ewan },
-  { name: 'Aarsh Mittal', link: 'https://aarsh.dev', image: aarsh },
   { name: 'Robert Molina', link: 'https://www.linkedin.com/in/rcmolina', image: robert },
 ];
 
